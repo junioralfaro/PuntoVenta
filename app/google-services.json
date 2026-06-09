@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "855071870450",
+    "project_id": "puntoventapos",
+    "storage_bucket": "puntoventapos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855071870450:android:81f3821008fe6553576f6b",
+        "android_client_info": {
+          "package_name": "com.puntoventa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPU8YU971kHu3z8A894N2EoWWKWtGxOh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855071870450:android:f50a402504d12837576f6b",
+        "android_client_info": {
+          "package_name": "com.puntoventa.shopping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPU8YU971kHu3z8A894N2EoWWKWtGxOh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
